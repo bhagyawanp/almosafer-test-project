@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-15T17:16:32 IST" name="Default suite" finished-at="2025-08-15T17:16:36 IST" duration-ms="4350">
+    <groups>
+    </groups>
+    <test started-at="2025-08-15T17:16:32 IST" name="Default test" finished-at="2025-08-15T17:16:36 IST" duration-ms="4350">
+      <class name="com.almosafer.testcases.PackagesTests">
+        <test-method signature="verifyPackagesFlow()[pri:0, instance:com.almosafer.testcases.PackagesTests@2a5b3fee]" started-at="2025-08-15T17:16:32 IST" name="verifyPackagesFlow" finished-at="2025-08-15T17:16:36 IST" duration-ms="4290" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPackagesFlow -->
+      </class> <!-- com.almosafer.testcases.PackagesTests -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
